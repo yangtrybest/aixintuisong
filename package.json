@@ -1,0 +1,11 @@
+{
+  "name": "heart-pusher",
+  "version": "1.0.0",
+  "description": "动态爱心推送系统",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
